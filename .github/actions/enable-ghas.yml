@@ -1,0 +1,16 @@
+name: "enable-ghas"
+description: "Enable Dependabot, CodeQL (code scanning) and Secret Scanning for a repo"
+author: "Your Team"
+inputs:
+  enable_dependabot:
+    description: "true/false"
+    required: true
+  enable_code_scanning:
+    description: "true/false"
+    required: true
+  enable_secret_scanning:
+    description: "true/false"
+    required: true
+runs:
+  using: "node16"
+  main: "index.js"
